@@ -8,4 +8,3 @@ Currently learning:
 - AI in Testing
 
 This repository will contain my learning projects and practice scripts.
-# Playwright
